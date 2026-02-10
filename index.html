@@ -4,35 +4,51 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sign-up</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div id="main">
-
+    <div id="page">
         <img id="leaf" src="image.png" alt="green leaf">
-
         <div id="right_half">
-            <div>blabla</div>
+            <div id="top">
+                <p>This is not a real online service! You know you need something like this in your life to help you realize your deepest dreams. 
+                <br>
+                Sign up <em>now</em> to get started.
+                <br>
+                <br>
+                You <know>know</know> you want to.</b></p>
+            </div>
             
-            <form id="signup" action="post">
-                <label for="first_name">first_name</label>
-                <input id = "first_name" type="text">
+            <div id="main">
+                <h1>Leťs do this!</h1>
+                <form id="form" action="post">
+                    <div>
+                        <label for="first_name">first name</label>
+                        <input id = "first_name" type="text">
+                        <label for="last_name">last name</label>
+                        <input id = "last_name" type="text">
+                        <label for="email">email</label>
+                        <input id = "email" type="text">
+                    </div>
+                    <div>
+                        <label for="phone_number">phone number</label>
+                        <input id = "phone_number" type="text">
+                        <label for="password">password</label>
+                        <input id = "password" type="text">
+                        <label for="confirm_password">confirm password</label>
+                        <input id = "confirm_password" type="text">
+                    </div>
+                </form>
+            </div>
             
-                <label for="last_name">last_name</label>
-                <input id = "last_name" type="text">
-            
-                <label for="email">email</label>
-                <input id = "email" type="text">
-            
-                <label for="phone_number">phone_number</label>
-                <input id = "phone_number" type="text">
-            
-                <label for="password">password</label>
-                <input id = "password" type="text">
-                <label for="confirm_password">confirm_password</label>
-                <input id = "confirm_password" type="text">
-            </form>
-            <div>blabla</div>
+            <div id="bot">
+                <button id="submit" type="submit" form="form">
+                    Create Account
+                </button>
+                <p>
+                    Already have an account? <a>Log in</a>
+                </p>
+            </div>
         </div>
     </div>
         

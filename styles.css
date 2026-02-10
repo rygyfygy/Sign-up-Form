@@ -1,0 +1,116 @@
+/* roboto-flex-regular - latin */
+@font-face {
+    font-display: swap;
+    font-family: 'Roboto Flex';
+    font-style: normal;
+    font-weight: 400;
+    src: url('fonts/roboto-flex-v30-latin-regular.woff2') format('woff2');
+}
+
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Zalando Sans';
+    font-style: normal;
+    font-weight: 400;
+    src: url('../fonts/zalando-sans-v2-latin-regular.woff2') format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+body {
+    font-family: 'Zalando Sans', 'Roboto Flex', sans-serif;
+    margin: 0;
+}
+
+#page {
+    display: flex;
+    flex-direction: row;
+}
+
+#main {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    height: 18rem;
+    background-color: white;
+    box-shadow: 0px 10px 10px #00000099;
+    gap: 0.5rem;
+    justify-content: space-around;
+    padding-bottom: 1rem;
+
+    & h1 {
+        align-self: baseline;
+    }
+}
+
+#form {
+    text-transform: uppercase;
+    font-size: x-small;
+    font-weight: 900;
+    letter-spacing: 2px;
+    
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 4rem;
+
+    > div {
+        display: flex;
+        flex-direction: column;
+        gap: 0.1rem;
+    }
+
+    & input {
+        margin-bottom: 1rem;
+    }
+
+}
+
+#right_half {
+    display: flex;
+    flex-direction: column;
+    flex: 1 0 auto;
+    justify-content: space-around;
+    background-color: whitesmoke;
+    > div{
+        padding-left: 3rem;
+        padding-right: 3rem;
+    }
+}
+
+#leaf {
+    height: 100vh;
+}
+
+#submit {
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    font-size: large;
+    background-color: rgb(84, 104, 65);
+    border-radius: 5px;
+    text-decoration: none;
+    padding: 1rem;
+    width: 20rem;
+    border: none;
+}
+
+#top {
+    font-size: x-large;
+    font-weight: bold;
+    
+    max-width: 100%;
+    padding-top: 10rem;
+
+    & p {
+        word-wrap: break-word;
+        text-wrap-style:balance;
+        width: 60rem;
+    }
+ 
+}
+
+#bot {
+    padding-top: 3rem;
+    padding-bottom: 10rem;
+}
