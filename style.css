@@ -1,0 +1,25 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+#main {
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+}
+
+#signup {
+    display: flex;
+    flex-direction: column;
+    
+}
+
+#right_half {
+    display:flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+#leaf {
+    height: 100vh;
+}
